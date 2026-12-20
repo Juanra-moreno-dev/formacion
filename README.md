@@ -12,4 +12,4 @@ Aquí recopilo los certificados de los cursos que voy completando en mi aprendiz
 | **Inteligencia Artificial** | [Ver certificado](./certificado_IA.jpg) |
 | **Inteligencia Artificial (BigSchool)** | [Ver certificado](./certificado_IA_bigschool.jpg) |
 
-*En formación continua — Juan Ramón (`evismael23-arch`)*
+*En formación continua — Juan Ramón 
